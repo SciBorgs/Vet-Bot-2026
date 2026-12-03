@@ -54,7 +54,7 @@ public final class Ports {
   }
 
   public static final class EndEffector {
-    public static final int MOTOR_CLAW = 8; // TODO: Change all 3
+    public static final int MOTOR_CLAW = 4; // TODO: Change all 3
     public static final int MOTOR_PIVOT = 9;
     public static final int ENCODER = 52;
 
@@ -62,7 +62,7 @@ public final class Ports {
   }
 
   public static final class LEDs {
-    public static final int LED_PORT = 9;
+    public static final int LED_PORT = 0;
 
     private LEDs() {}
   }

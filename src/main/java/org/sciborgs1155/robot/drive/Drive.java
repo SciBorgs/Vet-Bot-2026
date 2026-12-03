@@ -210,7 +210,8 @@ public class Drive extends SubsystemBase implements AutoCloseable {
 
         case SPARK ->
             new Drive(
-                new NavXGyro(),
+                // new NavXGyro(),
+                new NoGyro(),
                 new SparkModule(
                     FRONT_LEFT_DRIVE,
                     FRONT_LEFT_TURNING,

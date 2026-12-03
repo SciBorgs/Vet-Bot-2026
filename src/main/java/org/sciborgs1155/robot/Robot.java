@@ -58,7 +58,7 @@ public class Robot extends CommandRobot {
   private final PowerDistribution pdh = new PowerDistribution();
 
   // SUBSYSTEMS
-  private final Drive drive = Drive.create();
+  private final Drive drive = Drive.none();
   private final Vision vision = Vision.create();
   private final EndEffectorPivot endEffectorPivot = EndEffectorPivot.create();
   private final EndEffectorHold endEffectorHold = EndEffectorHold.create();
@@ -201,9 +201,10 @@ public class Robot extends CommandRobot {
 
     // TODO: Add any additional bindings.
     driver.a().onTrue(endEffectorPivot.turn(2));
-    driver.x().onTrue(endEffectorPivot.turn(-2));
+    driver.x().whileTrue(endEffectorPivot.turn(-2));
     driver.y().onTrue(endEffectorPivot.goTo(Math.PI));
-    driver.a().onTrue(endEffectorHold.in());
+    driver.povDown().whileTrue(endEffectorHold.in());
+    driver.povUp().onTrue(endEffectorHold.in());
   }
 
   /**
