@@ -1,10 +1,10 @@
-package org.sciborgs1155.robot.endeffectorpivot;
+package org.sciborgs1155.robot.pivot;
 
 import static edu.wpi.first.units.Units.MetersPerSecond;
 import static edu.wpi.first.units.Units.Radians;
 import static edu.wpi.first.units.Units.Volts;
 import static org.sciborgs1155.robot.Ports.EndEffector.*;
-import static org.sciborgs1155.robot.endeffectorpivot.EndEffectorPivotConstants.*;
+import static org.sciborgs1155.robot.pivot.EndEffectorPivotConstants.*;
 
 import com.ctre.phoenix6.SignalLogger;
 import edu.wpi.first.epilogue.Logged;
@@ -121,6 +121,22 @@ public class EndEffectorPivot extends SubsystemBase implements AutoCloseable {
     return turn(0);
   }
 
+    /**
+   * @return where we want the position to be
+   */
+  @Logged
+  public double positionSetpoint() {
+    return pid.getSetpoint().position;
+  }
+
+  /**
+   * @return where we want the velocity to be
+   */
+  @Logged
+  public double velocitySetpoint() {
+    return pid.getSetpoint().velocity;
+  }
+
   /**
    * @param angle
    * @param pid set up pid
@@ -176,22 +192,6 @@ public class EndEffectorPivot extends SubsystemBase implements AutoCloseable {
   @Logged
   public double velocity() {
     return hardware.velocity();
-  }
-
-  /**
-   * @return where we want the position to be
-   */
-  @Logged
-  public double positionSetpoint() {
-    return pid.getSetpoint().position;
-  }
-
-  /**
-   * @return where we want the velocity to be
-   */
-  @Logged
-  public double velocitySetpoint() {
-    return pid.getSetpoint().velocity;
   }
 
   /**

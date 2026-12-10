@@ -1,9 +1,9 @@
-package org.sciborgs1155.robot.endeffectorpivot;
+package org.sciborgs1155.robot.pivot;
 
 import static edu.wpi.first.units.Units.Inches;
 import static edu.wpi.first.units.Units.Seconds;
 import static org.sciborgs1155.robot.Constants.PERIOD;
-import static org.sciborgs1155.robot.endeffectorpivot.EndEffectorPivotConstants.*;
+import static org.sciborgs1155.robot.pivot.EndEffectorPivotConstants.*;
 
 import edu.wpi.first.wpilibj.simulation.SingleJointedArmSim;
 

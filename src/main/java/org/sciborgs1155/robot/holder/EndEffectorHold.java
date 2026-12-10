@@ -1,9 +1,9 @@
-package org.sciborgs1155.robot.endeffectorhold;
+package org.sciborgs1155.robot.holder;
 
 import static edu.wpi.first.units.Units.Amps;
 import static edu.wpi.first.units.Units.Radians;
 import static org.sciborgs1155.robot.Ports.EndEffector.*;
-import static org.sciborgs1155.robot.endeffectorhold.EndEffectorHoldConstants.*;
+import static org.sciborgs1155.robot.holder.EndEffectorHoldConstants.*;
 
 import com.revrobotics.spark.SparkLowLevel.MotorType;
 import com.revrobotics.spark.SparkMax;

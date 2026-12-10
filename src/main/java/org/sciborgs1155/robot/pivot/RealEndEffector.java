@@ -1,12 +1,12 @@
-package org.sciborgs1155.robot.endeffectorpivot;
+package org.sciborgs1155.robot.pivot;
 
 import static edu.wpi.first.units.Units.Amps;
 import static edu.wpi.first.units.Units.Radians;
 import static edu.wpi.first.units.Units.RadiansPerSecond;
 import static org.sciborgs1155.robot.Ports.EndEffector.ENCODER;
 import static org.sciborgs1155.robot.Ports.EndEffector.MOTOR_PIVOT;
-import static org.sciborgs1155.robot.endeffectorpivot.EndEffectorPivotConstants.CURRENT_LIMIT;
-import static org.sciborgs1155.robot.endeffectorpivot.EndEffectorPivotConstants.GEARING;
+import static org.sciborgs1155.robot.pivot.EndEffectorPivotConstants.CURRENT_LIMIT;
+import static org.sciborgs1155.robot.pivot.EndEffectorPivotConstants.GEARING;
 
 import com.ctre.phoenix6.configs.CANcoderConfiguration;
 import com.ctre.phoenix6.hardware.CANcoder;

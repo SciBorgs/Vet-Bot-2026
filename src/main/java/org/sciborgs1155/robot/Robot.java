@@ -39,8 +39,8 @@ import org.sciborgs1155.robot.Ports.OI;
 import org.sciborgs1155.robot.commands.Alignment;
 import org.sciborgs1155.robot.commands.Autos;
 import org.sciborgs1155.robot.drive.Drive;
-import org.sciborgs1155.robot.endeffectorhold.EndEffectorHold;
-import org.sciborgs1155.robot.endeffectorpivot.EndEffectorPivot;
+import org.sciborgs1155.robot.holder.EndEffectorHold;
+import org.sciborgs1155.robot.pivot.EndEffectorPivot;
 import org.sciborgs1155.robot.vision.Vision;
 
 /**
@@ -203,7 +203,7 @@ public class Robot extends CommandRobot {
     driver.a().onTrue(endEffectorPivot.turn(2));
     driver.x().whileTrue(endEffectorPivot.turn(-2));
     driver.y().onTrue(endEffectorPivot.goTo(Math.PI));
-    driver.povDown().whileTrue(endEffectorHold.in());
+    driver.povDown().whileTrue(endEffectorHold.out());
     driver.povUp().onTrue(endEffectorHold.in());
   }
 

@@ -1,4 +1,4 @@
-package org.sciborgs1155.robot.endeffectorpivot;
+package org.sciborgs1155.robot.pivot;
 
 public class NoEndEffector implements EndEffectorIO {
 

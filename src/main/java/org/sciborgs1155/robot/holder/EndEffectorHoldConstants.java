@@ -1,4 +1,4 @@
-package org.sciborgs1155.robot.endeffectorhold;
+package org.sciborgs1155.robot.holder;
 
 import static edu.wpi.first.units.Units.Amps;
 import static edu.wpi.first.units.Units.Radians;
