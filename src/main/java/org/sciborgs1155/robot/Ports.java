@@ -53,8 +53,16 @@ public final class Ports {
     private Drive() {}
   }
 
+  public static final class EndEffector {
+    public static final int MOTOR_CLAW = 4; // TODO: Change encoder
+    public static final int MOTOR_PIVOT = 9;
+    public static final int ENCODER = 52;
+
+    private EndEffector() {}
+  }
+
   public static final class LEDs {
-    public static final int LED_PORT = 9;
+    public static final int LED_PORT = 0;
 
     private LEDs() {}
   }
